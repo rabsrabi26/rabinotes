@@ -15,6 +15,9 @@ A lightweight, responsive personal blog for [blog.rabsrabi.com](https://blog.rab
 ## Brand kit
 `assets/brand/` holds a copy of the rabsrabi brand kit (v1) from <https://github.com/rabsrabi26/brand>. Do not edit those two files here; update them by copying from that repository. Page-specific styles live in `assets/style.css` and `admin/admin.css`.
 
+## Sitemap
+`sitemap.xml` is generated. Do not edit it by hand. When `assets/posts.js` or `index.html` changes on `main` (including publishing from the admin editor), the **Update sitemap** workflow rebuilds it and publishes it. You can also run the workflow from the **Actions** tab.
+
 ## Add a note
 Edit `assets/posts.js` and add an object to `window.RABI_POSTS`. Each entry has a unique `slug`, `title`, `category`, ISO date, estimated reading time, description and HTML body. The post is available at `/post.html?slug=your-slug`.
 
