@@ -4,7 +4,8 @@ A lightweight, responsive personal blog for [blog.rabsrabi.com](https://blog.rab
 
 ## Features
 - The shared rabsrabi brand: same logo, colors, type, header and footer as the portfolio and admin
-- Auto, Light and Dark themes, saved for all of .rabsrabi.com
+- One theme button (System, Light, Dark), saved for all of .rabsrabi.com
+- Mobile navigation menu from the brand kit
 - Command palette (Ctrl/Cmd+K or "/") with every note
 - Search and category filters
 - Individual note pages
