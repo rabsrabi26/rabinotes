@@ -54,6 +54,7 @@
 .article-body blockquote { border-left: 3px solid var(--signal); padding: 4px 0 4px 18px; color: var(--muted); margin: 1.4em 0; font-size: 1.05em; }
 .article-body img { display: block; max-width: 100%; height: auto; margin: 28px auto; border-radius: var(--r-md); }
 .article-body ul, .article-body ol { padding-left: 24px; margin: 0 0 1.1em; }
+.article-body mjx-container[display="true"] { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: .35em 0; }
 .article-footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); }
 .not-found { text-align: center; padding: 96px 0; }
 .not-found h1 { font-size: 44px; margin: 14px 0; }
