@@ -4,9 +4,12 @@
  document.title=post.title+' · rabsrabi notes';document.querySelector('meta[name="description"]').content=post.description;
  const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
  target.innerHTML=`<a class="back-link" href="/#writing">&larr; ALL NOTES</a><header class="article-head"><div class="eyebrow">${escapeHtml(post.category||'Notes')}</div><h1>${escapeHtml(post.title)}</h1><p class="article-description">${escapeHtml(post.description)}</p><div class="article-meta"><time datetime="${escapeHtml(post.date)}">${new Date(post.date+'T00:00:00').toLocaleDateString('en',{month:'long',day:'numeric',year:'numeric'})}</time><span>${escapeHtml(post.read)}</span><span>Rabiul Islam</span></div>${(post.tags||[]).length?`<div class="article-tags">${post.tags.map(tag=>`<span class="tag plain">${escapeHtml(tag)}</span>`).join('')}</div>`:''}</header><div class="article-body">${post.body}</div><div class="article-footer"><a class="underlined-link" href="/#writing">← Explore more notes</a></div>`;
-  if (window.MathJax?.startup?.promise) {
+  const renderArticleMath = () => {
+    if (!window.MathJax?.startup?.promise) return;
     window.MathJax.startup.promise
       .then(() => window.MathJax.typesetPromise([target]))
       .catch(error => console.error('MathJax article rendering failed:', error));
-  }
+  };
+  if (document.readyState === 'complete') renderArticleMath();
+  else window.addEventListener('load', renderArticleMath, { once: true });
 })();
